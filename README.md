@@ -2,6 +2,15 @@
   <img src="banner.svg" alt="TheBlackSide243 — apps for iPhone, tools for Windows, firmware for ESP32" width="100%">
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Swift-0b0e14?style=for-the-badge&logo=swift&logoColor=F05138" alt="Swift">
+  <img src="https://img.shields.io/badge/SwiftUI-0b0e14?style=for-the-badge&logo=swift&logoColor=4da3ff" alt="SwiftUI">
+  <img src="https://img.shields.io/badge/C++-0b0e14?style=for-the-badge&logo=cplusplus&logoColor=4da3ff" alt="C++">
+  <img src="https://img.shields.io/badge/C%23-0b0e14?style=for-the-badge&logo=dotnet&logoColor=9b6bff" alt="C#">
+  <img src="https://img.shields.io/badge/PowerShell-0b0e14?style=for-the-badge&logo=gnubash&logoColor=4da3ff" alt="PowerShell">
+  <img src="https://img.shields.io/badge/ESP32-0b0e14?style=for-the-badge&logo=espressif&logoColor=E7352C" alt="ESP32">
+</p>
+
 I build the apps I wanted and couldn't find: a ski tracker, a lap timer, a wardrobe, a notebook, and a few Windows tools for gaming. Most of them speak English and Italian.
 
 *Faccio le app che cercavo e non trovavo. Quasi tutte sono in italiano e in inglese.*
@@ -53,5 +62,7 @@ All four install from one source for Feather or AltStore: [**feather-repo**](htt
 ## Self-hosted
 
 [**openGym**](https://github.com/TheBlackSide243/openGym) is my build of the self-hosted gym and body-weight tracker, with the changes I send upstream.
+
+<p align="center"><img src="footer.svg" alt="" width="100%"></p>
 
 <p align="center"><sub><a href="https://link.tbsgaming.win">link.tbsgaming.win</a></sub></p>
