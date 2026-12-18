@@ -1,27 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="TheBlackSide243 — apps for iPhone, tools for Windows, firmware for ESP32">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="TheBlackSide243 — apps for iPhone and Apple Watch, tools for Windows gaming, firmware for ESP32">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0e1116"/>
-      <stop offset="1" stop-color="#151b26"/>
+      <stop offset="0" stop-color="#0b0e14"/>
+      <stop offset="1" stop-color="#131a2a"/>
     </linearGradient>
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#4da3ff"/>
+    <linearGradient id="titleU" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
+      <stop offset="0" stop-color="#f2f5f9"/>
+      <stop offset="0.5" stop-color="#4da3ff"/>
+      <stop offset="1" stop-color="#f2f5f9"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1200 0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4da3ff" stop-opacity="0.35"/>
       <stop offset="1" stop-color="#4da3ff" stop-opacity="0"/>
-    </linearGradient>
+    </radialGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
     </pattern>
-    <clipPath id="r"><rect width="1200" height="280" rx="18"/></clipPath>
+    <clipPath id="r"><rect width="1200" height="320" rx="18"/></clipPath>
+    <clipPath id="c1"><rect x="74" y="200" height="40" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;436;436;0;0" keyTimes="0;0.1;0.28;0.33;1"/></rect></clipPath>
+    <clipPath id="c2"><rect x="74" y="200" height="40" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;343;343;0;0" keyTimes="0;0.333;0.42;0.61;0.66;1"/></rect></clipPath>
+    <clipPath id="c3"><rect x="74" y="200" height="40" width="0"><animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;264;264;0" keyTimes="0;0.667;0.74;0.94;1"/></rect></clipPath>
+    <path id="ridge" d="M600 320 L770 150 L835 205 L950 70 L1085 215 L1135 170 L1200 225"/>
+    <style>
+      .mono{font-family:Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace;font-size:22px;fill:#9aa7b8}
+      .star{fill:#cfe3ff;animation:tw 4s ease-in-out infinite}
+      .s2{animation-delay:1.3s}.s3{animation-delay:2.6s}
+      @keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+      .draw{stroke-dasharray:1100;stroke-dashoffset:1100;animation:dr 2.6s ease-out .2s forwards}
+      @keyframes dr{to{stroke-dashoffset:0}}
+      .fill{opacity:0;animation:fi 1.2s ease-out 2.2s forwards}
+      @keyframes fi{to{opacity:1}}
+      .cur{fill:#4da3ff;animation:bl .9s steps(2) infinite}
+      @keyframes bl{50%{opacity:0}}
+      .pulse{animation:pu 2.4s ease-in-out infinite;transform-origin:950px 70px}
+      @keyframes pu{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.5);opacity:.4}}
+    </style>
   </defs>
   <g clip-path="url(#r)">
-    <rect width="1200" height="280" fill="url(#bg)"/>
-    <rect width="1200" height="280" fill="url(#grid)"/>
-    <!-- mountain line: a nod to Ski Apex and TrackLap -->
-    <path d="M620 280 L790 120 L850 170 L960 60 L1090 190 L1140 150 L1200 200 L1200 280 Z" fill="#4da3ff" fill-opacity="0.07"/>
-    <path d="M620 280 L790 120 L850 170 L960 60 L1090 190 L1140 150 L1200 200" fill="none" stroke="#4da3ff" stroke-opacity="0.45" stroke-width="2" stroke-linejoin="round"/>
-    <circle cx="960" cy="60" r="5" fill="#4da3ff"/>
-    <text x="72" y="128" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="700" fill="#f2f5f9" letter-spacing="-1">TheBlackSide243</text>
-    <rect x="74" y="152" width="220" height="3" rx="1.5" fill="url(#line)"/>
-    <text x="74" y="200" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#9aa7b8">Apps for iPhone · tools for Windows · firmware for ESP32</text>
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <circle cx="950" cy="90" r="260" fill="url(#glow)"/>
+
+    <circle class="star" cx="640" cy="52" r="1.6"/><circle class="star s2" cx="720" cy="96" r="1.2"/>
+    <circle class="star s3" cx="812" cy="40" r="1.8"/><circle class="star" cx="1050" cy="58" r="1.4"/>
+    <circle class="star s2" cx="1128" cy="104" r="1.7"/><circle class="star s3" cx="1168" cy="38" r="1.2"/>
+    <circle class="star s2" cx="560" cy="110" r="1.3"/><circle class="star s3" cx="884" cy="118" r="1.1"/>
+
+    <path class="fill" d="M600 320 L770 150 L835 205 L950 70 L1085 215 L1135 170 L1200 225 L1200 320 Z" fill="#4da3ff" fill-opacity="0.08"/>
+    <use href="#ridge" class="draw" fill="none" stroke="#4da3ff" stroke-opacity="0.6" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle class="pulse" cx="950" cy="70" r="6" fill="#4da3ff"/>
+    <circle r="4.5" fill="#ffffff" opacity="0">
+      <animateMotion dur="7s" begin="2.8s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear"><mpath href="#ridge"/></animateMotion>
+      <animate attributeName="opacity" values="0;1" dur="0.4s" begin="2.8s" fill="freeze"/>
+    </circle>
+
+    <text x="72" y="140" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="72" font-weight="800" fill="url(#titleU)" letter-spacing="-1.5">TheBlackSide243</text>
+
+    <g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.333"/>
+      <text class="mono" x="74" y="228" textLength="436" clip-path="url(#c1)">&gt; apps for iPhone and Apple Watch</text>
+      <rect class="cur" y="208" width="11" height="26" x="78"><animate attributeName="x" dur="12s" repeatCount="indefinite" values="78;514;514;78;78" keyTimes="0;0.1;0.28;0.33;1"/></rect>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.333;0.667"/>
+      <text class="mono" x="74" y="228" textLength="343" clip-path="url(#c2)">&gt; tools for Windows gaming</text>
+      <rect class="cur" y="208" width="11" height="26" x="78"><animate attributeName="x" dur="12s" repeatCount="indefinite" values="78;78;421;421;78;78" keyTimes="0;0.333;0.42;0.61;0.66;1"/></rect>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1" keyTimes="0;0.667"/>
+      <text class="mono" x="74" y="228" textLength="264" clip-path="url(#c3)">&gt; firmware for ESP32</text>
+      <rect class="cur" y="208" width="11" height="26" x="78"><animate attributeName="x" dur="12s" repeatCount="indefinite" values="78;78;342;342;78" keyTimes="0;0.667;0.74;0.94;1"/></rect>
+    </g>
   </g>
 </svg>
