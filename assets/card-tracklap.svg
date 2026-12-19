@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300" role="img" aria-label="TrackLap: Lap timer for track days: laps, sectors and live delta from a 10 Hz GPS on any ESP32.">
+<defs>
+<linearGradient id="x-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12142c"/><stop offset="1" stop-color="#090a16"/></linearGradient>
+<radialGradient id="x-gl" cx="560" cy="0" r="420" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#22D3EE" stop-opacity=".2"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+<linearGradient id="x-bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE" stop-opacity=".75"/><stop offset=".45" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#67E8F9" stop-opacity=".5"/></linearGradient>
+<linearGradient id="x-icbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1e3c"/><stop offset="1" stop-color="#0b0d1c"/></linearGradient>
+<pattern id="x-dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#fff" fill-opacity=".05"/></pattern>
+<clipPath id="x-card"><path d="M24 0H536A24 24 0 0 1 560 24V276A24 24 0 0 1 536 300H24A24 24 0 0 1 0 276V24A24 24 0 0 1 24 0Z"/></clipPath>
+<clipPath id="x-viz"><rect width="508" height="108" rx="14"/></clipPath>
+<clipPath id="x-ic"><rect x="26" y="26" width="60" height="60" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#x-card)">
+<rect width="560" height="300" fill="url(#x-bg)"/>
+<rect width="560" height="300" fill="url(#x-dots)"/>
+<rect width="560" height="300" fill="url(#x-gl)"/>
+</g>
+<path d="M24 1H536A23 23 0 0 1 559 24V276A23 23 0 0 1 536 299H24A23 23 0 0 1 1 276V24A23 23 0 0 1 24 1Z" fill="none" stroke="url(#x-bd)" stroke-width="1.5"/>
+<path d="M24 1H536A23 23 0 0 1 559 24V276A23 23 0 0 1 536 299H24A23 23 0 0 1 1 276V24A23 23 0 0 1 24 1Z" fill="none" stroke="#22D3EE" stroke-width="6" stroke-opacity=".22" stroke-linecap="round" pathLength="1000" stroke-dasharray="120 880">
+<animate attributeName="stroke-dashoffset" from="1000" to="0" dur="7s" begin="-3.5s" repeatCount="indefinite"/></path>
+<path d="M24 1H536A23 23 0 0 1 559 24V276A23 23 0 0 1 536 299H24A23 23 0 0 1 1 276V24A23 23 0 0 1 24 1Z" fill="none" stroke="#fff" stroke-width="1.8" stroke-opacity=".9" stroke-linecap="round" pathLength="1000" stroke-dasharray="60 940">
+<animate attributeName="stroke-dashoffset" from="970" to="-30" dur="7s" begin="-3.5s" repeatCount="indefinite"/></path>
+<g clip-path="url(#x-ic)"><svg x="26" y="26" width="60" height="60" viewBox="0 0 1024 1024">
+<defs>
+<linearGradient id="i-bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1D1D23"/>
+<stop offset="1" stop-color="#0F0F11"/>
+</linearGradient>
+<linearGradient id="i-track" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#67E8F9"/>
+<stop offset="1" stop-color="#0EA5C6"/>
+</linearGradient>
+<radialGradient id="i-glow" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#22D3EE" stop-opacity="0.55"/>
+<stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+</radialGradient>
+<pattern id="i-check" width="40" height="40" patternUnits="userSpaceOnUse">
+<rect width="40" height="40" fill="#F2F2F6"/>
+<rect width="20" height="20" fill="#0F0F11"/>
+<rect x="20" y="20" width="20" height="20" fill="#0F0F11"/>
+</pattern>
+</defs>
+<rect width="1024" height="1024" fill="url(#i-bg)"/>
+<circle cx="512" cy="500" r="400" fill="url(#i-glow)" opacity="0.35"/>
+<path d="M300 770 C 170 770 150 610 250 545 L 420 432 C 482 392 470 300 545 266 C 650 220 830 250 846 384 C 862 505 760 525 700 565 C 640 605 705 705 640 752 C 600 782 520 770 470 770 Z"
+fill="none" stroke="#2A2A31" stroke-width="118" stroke-linejoin="round"/>
+<path d="M300 770 C 170 770 150 610 250 545 L 420 432 C 482 392 470 300 545 266 C 650 220 830 250 846 384 C 862 505 760 525 700 565 C 640 605 705 705 640 752 C 600 782 520 770 470 770 Z"
+fill="none" stroke="url(#i-track)" stroke-width="46" stroke-linejoin="round"/>
+<rect x="370" y="700" width="40" height="140" fill="url(#i-check)" rx="4"/>
+<circle cx="846" cy="384" r="54" fill="#22D3EE" opacity="0.28"/>
+<circle cx="846" cy="384" r="30" fill="#FFFFFF"/>
+<circle cx="846" cy="384" r="16" fill="#22D3EE"/>
+</svg></g><rect x="26.5" y="26.5" width="59" height="59" rx="13.5" fill="none" stroke="#fff" stroke-opacity=".16"/>
+<text x="102" y="55" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="700" fill="#f5f7ff">TrackLap</text>
+<text x="103" y="79" font-family="ui-monospace,'SF Mono','Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#22D3EE" letter-spacing="1.6">IPHONE · ESP32 · BLUETOOTH</text>
+<text x="26" y="122" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="17" fill="#aab2c8">Lap timer for track days: laps, sectors and live delta</text><text x="26" y="146" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="17" fill="#aab2c8">from a 10 Hz GPS on any ESP32.</text>
+<g transform="translate(26,168)">
+<rect width="508" height="108" rx="14" fill="#060711"/>
+<g clip-path="url(#x-viz)">
+<path d="M75 86L40 84C18 83 14 52 34 44L86 26C104 20 112 34 124 40C140 48 150 20 176 18C208 16 222 44 204 58C192 67 170 60 160 72C150 86 130 89 110 88Z" fill="none" stroke="#1d2036" stroke-width="10" stroke-linejoin="round"/>
+<path d="M75 86L40 84C18 83 14 52 34 44L86 26C104 20 112 34 124 40C140 48 150 20 176 18C208 16 222 44 204 58C192 67 170 60 160 72C150 86 130 89 110 88Z" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="1" stroke-dasharray="3 5"/>
+<path d="M75 79V93" stroke="#fff" stroke-width="2.4"/>
+<path d="M75 86L40 84C18 83 14 52 34 44L86 26C104 20 112 34 124 40C140 48 150 20 176 18C208 16 222 44 204 58C192 67 170 60 160 72C150 86 130 89 110 88Z" fill="none" stroke="#22D3EE" stroke-width="3.2" stroke-linecap="round" pathLength="100" stroke-dasharray="16 84">
+<animate attributeName="stroke-dashoffset" from="16" to="-84" dur="6s" repeatCount="indefinite"/></path>
+<circle r="8" fill="#22D3EE" opacity=".3"><animateMotion dur="6s" repeatCount="indefinite" path="M75 86L40 84C18 83 14 52 34 44L86 26C104 20 112 34 124 40C140 48 150 20 176 18C208 16 222 44 204 58C192 67 170 60 160 72C150 86 130 89 110 88Z"/></circle>
+<circle r="3.8" fill="#fff"><animateMotion dur="6s" repeatCount="indefinite" path="M75 86L40 84C18 83 14 52 34 44L86 26C104 20 112 34 124 40C140 48 150 20 176 18C208 16 222 44 204 58C192 67 170 60 160 72C150 86 130 89 110 88Z"/></circle>
+<circle cx="253" cy="18" r="3" fill="#ff453a"><animate attributeName="opacity" values="1;.2;1" dur="1.2s" repeatCount="indefinite"/></circle>
+<text x="262" y="22" font-family="ui-monospace,'SF Mono','Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="10" fill="#7f88a8" letter-spacing="1">LAP 7 · LIVE</text>
+<text x="250" y="60" font-family="ui-monospace,'SF Mono','Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="30" fill="#fff" textLength="54" lengthAdjust="spacingAndGlyphs">1:2</text>
+<g transform="translate(304,60)"><clipPath id="d-s"><rect x="-1" y="-25.8" width="21.6" height="33.6"/></clipPath><g clip-path="url(#d-s)"><g font-family="ui-monospace,'SF Mono','Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="30" font-weight="400" fill="#fff"><text x="0" y="0.0">0</text><text x="0" y="42.0">1</text><text x="0" y="84.0">2</text><text x="0" y="126.0">3</text><text x="0" y="168.0">4</text><text x="0" y="210.0">5</text><animateTransform attributeName="transform" type="translate" calcMode="discrete" values="0 0.0;0 -42.0;0 -84.0;0 -126.0;0 -168.0;0 -210.0" dur="6s" repeatCount="indefinite"/></g></g></g>
+<text x="322" y="60" font-family="ui-monospace,'SF Mono','Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="30" fill="#fff">.</text>
+<g transform="translate(340,60)"><clipPath id="d-t"><rect x="-1" y="-25.8" width="21.6" height="33.6"/></clipPath><g clip-path="url(#d-t)"><g font-family="ui-monospace,'SF Mono','Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="30" font-weight="400" fill="#fff"><text x="0" y="0.0">0</text><text x="0" y="42.0">1</text><text x="0" y="84.0">2</text><text x="0" y="126.0">3</text><text x="0" y="168.0">4</text><text x="0" y="210.0">5</text><text x="0" y="252.0">6</text><text x="0" y="294.0">7</text><text x="0" y="336.0">8</text><text x="0" y="378.0">9</text><animateTransform attributeName="transform" type="translate" calcMode="discrete" values="0 0.0;0 -42.0;0 -84.0;0 -126.0;0 -168.0;0 -210.0;0 -252.0;0 -294.0;0 -336.0;0 -378.0" dur="1s" repeatCount="indefinite"/></g></g></g>
+<g transform="translate(358,60)"><clipPath id="d-h"><rect x="-1" y="-25.8" width="21.6" height="33.6"/></clipPath><g clip-path="url(#d-h)"><g font-family="ui-monospace,'SF Mono','Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="30" font-weight="400" fill="#fff"><text x="0" y="0.0">0</text><text x="0" y="42.0">3</text><text x="0" y="84.0">6</text><text x="0" y="126.0">9</text><text x="0" y="168.0">2</text><text x="0" y="210.0">5</text><text x="0" y="252.0">8</text><text x="0" y="294.0">1</text><text x="0" y="336.0">4</text><text x="0" y="378.0">7</text><animateTransform attributeName="transform" type="translate" calcMode="discrete" values="0 0.0;0 -42.0;0 -84.0;0 -126.0;0 -168.0;0 -210.0;0 -252.0;0 -294.0;0 -336.0;0 -378.0" dur="0.5s" repeatCount="indefinite"/></g></g></g>
+<g><rect x="402" y="38" width="94" height="27" rx="7" fill="#32d74b" fill-opacity=".14" stroke="#32d74b" stroke-opacity=".7"/>
+<text x="449" y="57" text-anchor="middle" font-family="ui-monospace,'SF Mono','Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="15" font-weight="700" fill="#32d74b">-0.214</text>
+<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.22;.3;1" dur="6s" repeatCount="indefinite"/></g>
+<rect x="250" y="76" width="78" height="9" rx="3" fill="#1b1e30"/><rect x="250" y="76" width="78" height="9" rx="3" fill="#b65cff"><animate attributeName="opacity" calcMode="discrete" values="1;0;1" keyTimes="0;.22;.333" dur="6s" repeatCount="indefinite"/></rect><text x="250" y="100" font-family="ui-monospace,'SF Mono','Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="9.5" fill="#7f88a8">S1</text><rect x="334" y="76" width="78" height="9" rx="3" fill="#1b1e30"/><rect x="334" y="76" width="78" height="9" rx="3" fill="#32d74b"><animate attributeName="opacity" calcMode="discrete" values="1;0;1" keyTimes="0;.22;.667" dur="6s" repeatCount="indefinite"/></rect><text x="334" y="100" font-family="ui-monospace,'SF Mono','Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="9.5" fill="#7f88a8">S2</text><rect x="418" y="76" width="78" height="9" rx="3" fill="#1b1e30"/><rect x="418" y="76" width="78" height="9" rx="3" fill="#ffd60a"><animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;.22" dur="6s" repeatCount="indefinite"/></rect><text x="418" y="100" font-family="ui-monospace,'SF Mono','Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="9.5" fill="#7f88a8">S3</text>
+</g>
+<rect x=".5" y=".5" width="507" height="107" rx="13.5" fill="none" stroke="#fff" stroke-opacity=".08"/>
+</g>
+</svg>

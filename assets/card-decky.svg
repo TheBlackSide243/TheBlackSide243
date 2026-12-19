@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300" role="img" aria-label="Decky Manager: Installs, runs and auto-updates Decky Loader inside Steam Big Picture. One tiny exe, zero dependencies.">
+<defs>
+<linearGradient id="x-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12142c"/><stop offset="1" stop-color="#090a16"/></linearGradient>
+<radialGradient id="x-gl" cx="560" cy="0" r="420" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2DD4BF" stop-opacity=".2"/><stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/></radialGradient>
+<linearGradient id="x-bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2DD4BF" stop-opacity=".75"/><stop offset=".45" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#7DF9E6" stop-opacity=".5"/></linearGradient>
+<linearGradient id="x-icbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1e3c"/><stop offset="1" stop-color="#0b0d1c"/></linearGradient>
+<pattern id="x-dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#fff" fill-opacity=".05"/></pattern>
+<clipPath id="x-card"><path d="M24 0H536A24 24 0 0 1 560 24V276A24 24 0 0 1 536 300H24A24 24 0 0 1 0 276V24A24 24 0 0 1 24 0Z"/></clipPath>
+<clipPath id="x-viz"><rect width="508" height="108" rx="14"/></clipPath>
+<clipPath id="x-ic"><rect x="26" y="26" width="60" height="60" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#x-card)">
+<rect width="560" height="300" fill="url(#x-bg)"/>
+<rect width="560" height="300" fill="url(#x-dots)"/>
+<rect width="560" height="300" fill="url(#x-gl)"/>
+</g>
+<path d="M24 1H536A23 23 0 0 1 559 24V276A23 23 0 0 1 536 299H24A23 23 0 0 1 1 276V24A23 23 0 0 1 24 1Z" fill="none" stroke="url(#x-bd)" stroke-width="1.5"/>
+<path d="M24 1H536A23 23 0 0 1 559 24V276A23 23 0 0 1 536 299H24A23 23 0 0 1 1 276V24A23 23 0 0 1 24 1Z" fill="none" stroke="#2DD4BF" stroke-width="6" stroke-opacity=".22" stroke-linecap="round" pathLength="1000" stroke-dasharray="120 880">
+<animate attributeName="stroke-dashoffset" from="1000" to="0" dur="7s" begin="-0.8s" repeatCount="indefinite"/></path>
+<path d="M24 1H536A23 23 0 0 1 559 24V276A23 23 0 0 1 536 299H24A23 23 0 0 1 1 276V24A23 23 0 0 1 24 1Z" fill="none" stroke="#fff" stroke-width="1.8" stroke-opacity=".9" stroke-linecap="round" pathLength="1000" stroke-dasharray="60 940">
+<animate attributeName="stroke-dashoffset" from="970" to="-30" dur="7s" begin="-0.8s" repeatCount="indefinite"/></path>
+<rect x="26" y="26" width="60" height="60" rx="14" fill="url(#x-icbg)"/><rect x="26.5" y="26.5" width="59" height="59" rx="13.5" fill="none" stroke="#2DD4BF" stroke-opacity=".55"/><path transform="translate(26,26)" d="M23 11V21M37 11V21M17 21H43V29A13 13 0 0 1 17 29ZM30 42V50" fill="none" stroke="#2DD4BF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="102" y="55" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="700" fill="#f5f7ff">Decky Manager</text>
+<text x="103" y="79" font-family="ui-monospace,'SF Mono','Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#2DD4BF" letter-spacing="1.6">WINDOWS · C#</text>
+<text x="26" y="122" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="17" fill="#aab2c8">Installs, runs and auto-updates Decky Loader inside</text><text x="26" y="146" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="17" fill="#aab2c8">Steam Big Picture. One tiny exe, zero dependencies.</text>
+<g transform="translate(26,168)">
+<rect width="508" height="108" rx="14" fill="#060711"/>
+<g clip-path="url(#x-viz)">
+<defs><linearGradient id="k-b" x1="0" x2="1"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#7df9e6"/></linearGradient></defs>
+<circle cx="22" cy="21" r="4.5" fill="#6b7288"/>
+<circle cx="22" cy="21" r="4.5" fill="#32d74b" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1" keyTimes="0;.4" dur="8s" repeatCount="indefinite"/></circle>
+<g opacity="0"><circle cx="22" cy="21" r="4.5" fill="none" stroke="#32d74b" stroke-width="1.5">
+<animate attributeName="r" values="4.5;12" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="1.6s" repeatCount="indefinite"/></circle>
+<animate attributeName="opacity" calcMode="discrete" values="0;1" keyTimes="0;.4" dur="8s" repeatCount="indefinite"/></g>
+<text x="36" y="26" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="600" fill="#f1f4fb">Decky Loader</text>
+<g font-family="ui-monospace,'SF Mono','Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="11" text-anchor="end">
+<text x="318" y="25" fill="#7f88a8">stopped<animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;.4" dur="8s" repeatCount="indefinite"/></text>
+<text x="318" y="25" fill="#32d74b" opacity="0">running<animate attributeName="opacity" calcMode="discrete" values="0;1" keyTimes="0;.4" dur="8s" repeatCount="indefinite"/></text>
+</g>
+<text x="14" y="55" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#aab2c8">Auto-update</text>
+<rect x="104" y="46" width="214" height="9" rx="4.5" fill="#1b1e30"/>
+<rect x="104" y="46" width="0" height="9" rx="4.5" fill="url(#k-b)">
+<animate attributeName="width" values="0;0;214;214;0" keyTimes="0;.42;.74;.96;1" dur="8s" repeatCount="indefinite"/></rect>
+<g font-family="ui-monospace,'SF Mono','Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="10" fill="#7f88a8">
+<text x="104" y="71">waiting for Steam…<animate attributeName="opacity" calcMode="discrete" values="1;0" keyTimes="0;.42" dur="8s" repeatCount="indefinite"/></text>
+<text x="104" y="71" opacity="0">downloading update…<animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;.42;.74" dur="8s" repeatCount="indefinite"/></text>
+<text x="104" y="71" opacity="0" fill="#2DD4BF">up to date<animate attributeName="opacity" calcMode="discrete" values="0;1" keyTimes="0;.74" dur="8s" repeatCount="indefinite"/></text>
+</g>
+<rect x="14.0" y="78" width="89.7" height="22" rx="11" fill="#fff" fill-opacity=".05" stroke="#2DD4BF" stroke-opacity=".4"/><text x="26.0" y="95.5" font-family="ui-monospace,'SF Mono','Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#cdd4ea" textLength="65.7" lengthAdjust="spacingAndGlyphs">70 KB exe</text><rect x="111.7" y="78" width="133.5" height="22" rx="11" fill="#fff" fill-opacity=".05" stroke="#2DD4BF" stroke-opacity=".4"/><text x="123.7" y="95.5" font-family="ui-monospace,'SF Mono','Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#cdd4ea" textLength="109.5" lengthAdjust="spacingAndGlyphs">no dependencies</text><rect x="253.2" y="78" width="75.1" height="22" rx="11" fill="#fff" fill-opacity=".05" stroke="#2DD4BF" stroke-opacity=".4"/><text x="265.2" y="95.5" font-family="ui-monospace,'SF Mono','Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="10.5" fill="#cdd4ea" textLength="51.1" lengthAdjust="spacingAndGlyphs">EN / IT</text>
+<rect x="438" y="28" width="54" height="52" rx="11" fill="#11142a" stroke="#2DD4BF" stroke-opacity=".6" stroke-width="1.5"/>
+<rect x="446" y="43" width="16" height="5" rx="2" fill="#000"/><rect x="446" y="60" width="16" height="5" rx="2" fill="#000"/>
+<circle cx="465" cy="54" r="30" fill="none" stroke="#2DD4BF" stroke-width="2" opacity="0">
+<animate attributeName="r" values="30;30;44;44" keyTimes="0;.4;.58;1" dur="8s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;0;.7;0;0" keyTimes="0;.4;.41;.58;1" dur="8s" repeatCount="indefinite"/></circle>
+<g>
+<path d="M376 54C356 54 364 94 346 100V112" fill="none" stroke="#3a4060" stroke-width="5" stroke-linecap="round"/>
+<rect x="416" y="43" width="18" height="5" rx="1.5" fill="#e3e9f7"/><rect x="416" y="60" width="18" height="5" rx="1.5" fill="#e3e9f7"/>
+<rect x="374" y="34" width="42" height="40" rx="10" fill="url(#k-b)"/>
+<rect x="382" y="42" width="6" height="24" rx="3" fill="#000" fill-opacity=".18"/>
+<animateTransform attributeName="transform" type="translate" calcMode="spline" keySplines="0 0 1 1;.6 0 .3 1;0 0 1 1;.4 0 .6 1"
+values="0 0;0 0;22 0;22 0;0 0" keyTimes="0;.22;.4;.94;1" dur="8s" repeatCount="indefinite"/>
+</g>
+<g opacity="0"><path d="M438 54l-8 -18" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><path d="M438 54l2 -22" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><path d="M438 54l-14 -8" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><path d="M438 54l-8 18" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><path d="M438 54l2 22" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><path d="M438 54l-14 8" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.395;.41;.5;1" dur="8s" repeatCount="indefinite"/></g>
+</g>
+<rect x=".5" y=".5" width="507" height="107" rx="13.5" fill="none" stroke="#fff" stroke-opacity=".08"/>
+</g>
+</svg>
