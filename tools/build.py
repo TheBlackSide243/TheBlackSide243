@@ -956,10 +956,10 @@ def cards():
          ['Installs, runs and auto-updates Decky Loader inside', 'Steam Big Picture. One tiny exe, zero dependencies.'],
          viz_decky('#2DD4BF'), beam=.8)
     card('card-opengym.svg', 1126, '#A78BFA', '#F472B6',
-         glyph_icon('M12 30H48M16 21V39M22 16V44M38 16V44M44 21V39', '#A78BFA'), 'openGym', 'SELF-HOSTED · MY BUILD',
-         ['Self-hosted gym tracker: routines, workouts and which', 'muscles are trained, fatigued or detrained.'],
+         glyph_icon('M12 30H48M16 21V39M22 16V44M38 16V44M44 21V39', '#A78BFA'), 'openGym', 'OPEN SOURCE · I CONTRIBUTE',
+         ['Open-source gym tracker by Duarte Santos: routines,', 'workouts and which muscles are trained or fatigued.'],
          viz_gym('#A78BFA', '#F472B6'),
-         chips=['supersets & warm-ups', 'FitNotes / Strong / Hevy import', 'passkey login', 'your data, your server'], beam=6, cta='SEE MY BUILD ON GITHUB')
+         chips=['iPhone + Apple Watch', 'Android APK', 'FitNotes / Strong / Hevy import', 'self-host or phone only'], beam=6, cta='SEE THE PROJECT ON GITHUB')
 
 
 if __name__ == '__main__':

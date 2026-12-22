@@ -41,7 +41,7 @@
 
 <p align="center"><img src="assets/h-selfhosted.svg" width="100%" alt="Self-hosted"></p>
 <p align="center">
-  <a href="https://github.com/TheBlackSide243/openGym"><img src="assets/card-opengym.svg" width="804" alt="openGym: my build of the self-hosted gym tracker"></a>
+  <a href="https://github.com/DuarteSantos8/openGym"><img src="assets/card-opengym.svg" width="804" alt="openGym: the open-source gym tracker I contribute to"></a>
 </p>
 
 <p align="center"><img src="assets/footer.svg" width="100%" alt=""></p>
