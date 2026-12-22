@@ -822,7 +822,114 @@ def viz_gym(acc, acc2):
 '''
 
 
+def viz_garage(acc, acc2, t=None):
+    """Km left to the next service counting down, the plan, the deadlines, and the garage door going up."""
+    L = {
+        'next': 'NEXT SERVICE', 'togo': 'km to go',
+        'sub': ['≈ 9 May at your usual pace', 'almost there: book the garage', 'service logged, counter reset'],
+        'plan': 'MAINTENANCE PLAN',
+        'rows': [('Brake pads', 'in 16 200 km'), ('Timing belt', 'in 7 months'), ('Tyres', 'in 9 800 km')],
+        'due': 'DEADLINES',
+        'dues': [('Inspection', '12 Mar'), ('Insurance', '41 days'), ('Road tax', '8 days')],
+        'paid': 'paid',
+    }
+    L.update(t or {})
+    GOOD, BAD = '#34d399', '#ff6b81'
+    T = 12
+
+    def at(x, y, items, attrs):
+        """Texts in the same place: each one shows from its moment (0..1) until the next one's."""
+        out = ''
+        for i, (t0, inner) in enumerate(items):
+            t1 = items[i + 1][0] if i + 1 < len(items) else 1
+            if i == 0:
+                vals, kts = '1;0', f'0;{t1}'
+            elif t1 >= 1:
+                vals, kts = '0;1', f'0;{t0}'
+            else:
+                vals, kts = '0;1;0', f'0;{t0};{t1}'
+            out += (f'<text x="{x}" y="{y}" {attrs} opacity="{1 if i == 0 else 0}">{inner}'
+                    f'<animate attributeName="opacity" calcMode="discrete" values="{vals}" keyTimes="{kts}" '
+                    f'dur="{T}s" repeatCount="indefinite"/></text>')
+        return out
+
+    left = [(0, '6 400', acc), (.15, '4 900', acc), (.30, '3 100', acc), (.45, '1 500', acc2), (.60, '300', BAD), (.78, '15 000', GOOD)]
+    big = at(18, 70, [(t0, f'<tspan font-family="{MONO}" font-size="34" font-weight="700" fill="{col}">{km}</tspan>'
+                           f'<tspan dx="9" font-family="{SANS}" font-size="13" fill="#7f88a8">{esc(L["togo"])}</tspan>')
+                      for t0, km, col in left], '')
+    sub = at(18, 90, [(0, f'<tspan fill="#aab2c8">{esc(L["sub"][0])}</tspan>'),
+                      (.60, f'<tspan fill="{BAD}">{esc(L["sub"][1])}</tspan>'),
+                      (.78, f'<tspan fill="{GOOD}">{esc(L["sub"][2])}</tspan>')], f'font-family="{SANS}" font-size="12"')
+    rows = ''
+    for i, ((name, when), lv, col) in enumerate(zip(L['rows'], (.46, .88, .67), (GOOD, acc2, GOOD))):
+        y, t0 = 152 + i * 28, .04 + i * .04
+        rows += (f'<text x="18" y="{y + 9}" font-family="{SANS}" font-size="13" fill="#cfd5e8">{esc(name)}</text>'
+                 f'<rect x="128" y="{y}" width="104" height="8" rx="4" fill="#1b1e30"/>'
+                 f'<rect x="128" y="{y}" width="0" height="8" rx="4" fill="{col}">'
+                 f'<animate attributeName="width" values="0;0;{104 * lv:.0f};{104 * lv:.0f};0" keyTimes="0;{t0:.2f};{t0 + .1:.2f};.97;1" '
+                 f'calcMode="spline" keySplines="0 0 1 1;.2 .7 .2 1;0 0 1 1;.4 0 .6 1" dur="{T}s" repeatCount="indefinite"/></rect>'
+                 f'<text x="242" y="{y + 9}" font-family="{MONO}" font-size="10" fill="{col}">{esc(when)}</text>')
+    dues = ''
+    for i, ((name, when), col) in enumerate(zip(L['dues'], (acc2, GOOD, BAD))):
+        y = 161 + i * 28
+        dues += f'<text x="374" y="{y}" font-family="{SANS}" font-size="13" fill="#cfd5e8">{esc(name)}</text>'
+        if i < 2:
+            dues += (f'<circle cx="362" cy="{y - 4.5}" r="3.5" fill="{col}"/>'
+                     f'<text x="522" y="{y}" text-anchor="end" font-family="{MONO}" font-size="10" fill="{col}">{esc(when)}</text>')
+        else:  # paid halfway: the deadline turns green
+            dues += (f'<circle cx="362" cy="{y - 4.5}" r="3.5" fill="{BAD}"><animate attributeName="fill" calcMode="discrete" '
+                     f'values="{BAD};{GOOD}" keyTimes="0;.5" dur="{T}s" repeatCount="indefinite"/></circle>'
+                     + at(522, y, [(0, f'<tspan fill="{BAD}">{esc(when)}</tspan>'), (.5, f'<tspan fill="{GOOD}">{esc(L["paid"])}</tspan>')],
+                          f'text-anchor="end" font-family="{MONO}" font-size="10"')
+                     + f'<path d="M{522 - len(L["paid"]) * 6 - 15} {y - 4}l3 3l5.5 -6.5" fill="none" stroke="{GOOD}" stroke-width="1.7" '
+                       f'stroke-linecap="round" stroke-linejoin="round" opacity="0"><animate attributeName="opacity" calcMode="discrete" '
+                       f'values="0;1" keyTimes="0;.5" dur="{T}s" repeatCount="indefinite"/></path>')
+    slats = ''.join(f'<path d="M352 {y}H672"/>' for y in (440, 518, 596, 674, 752))
+    return f'''
+<defs>
+  <linearGradient id="gr-glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{acc}" stop-opacity=".34"/><stop offset="1" stop-color="{acc}" stop-opacity="0"/></linearGradient>
+  <clipPath id="gr-door"><rect x="300" y="412" width="424" height="392"/></clipPath>
+</defs>
+<text x="18" y="27" font-family="{MONO}" font-size="10" fill="#7f88a8" letter-spacing="1.2">{esc(L["next"])}</text>
+{big}
+{sub}
+<rect x="18" y="102" width="312" height="8" rx="4" fill="#1b1e30"/>
+<rect x="18" y="102" width="179" height="8" rx="4" fill="{acc}">
+  <animate attributeName="width" values="179;210;247;281;306;312;0;0" keyTimes="0;.15;.3;.45;.6;.775;.8;1" dur="{T}s" repeatCount="indefinite"/>
+  <animate attributeName="fill" calcMode="discrete" values="{acc};{acc2};{BAD};{GOOD}" keyTimes="0;.45;.6;.78" dur="{T}s" repeatCount="indefinite"/></rect>
+<path d="M18 124H330" stroke="#fff" stroke-opacity=".07"/>
+<text x="18" y="141" font-family="{MONO}" font-size="10" fill="#7f88a8" letter-spacing="1.2">{esc(L["plan"])}</text>
+{rows}
+<path d="M346 14V234" stroke="#fff" stroke-opacity=".07"/>
+<g transform="translate(363,-22) scale(.16)">
+  <path d="M150 800H874" stroke="#fff" stroke-opacity=".14" stroke-width="12" stroke-linecap="round"/>
+  <path d="M332 560H692L780 860H244Z" fill="url(#gr-glow)" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.24;.32;.88;.94" dur="{T}s" repeatCount="indefinite"/></path>
+  <path d="M386 690L414 618Q422 600 442 600H582Q602 600 610 618L638 690" fill="none" stroke="#f2f5f9" stroke-width="34" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="362" y="680" width="300" height="104" rx="30" fill="#f2f5f9"/>
+  <rect x="392" y="776" width="60" height="44" rx="12" fill="#f2f5f9"/>
+  <rect x="572" y="776" width="60" height="44" rx="12" fill="#f2f5f9"/>
+  <g fill="{acc}"><circle cx="420" cy="732" r="20"/><circle cx="604" cy="732" r="20"/>
+    <animate attributeName="fill" calcMode="discrete" values="#59606e;{acc};#59606e" keyTimes="0;.28;.9" dur="{T}s" repeatCount="indefinite"/></g>
+  <g clip-path="url(#gr-door)"><g>
+    <rect x="322" y="412" width="380" height="384" fill="#141826"/>
+    <g fill="none" stroke="{acc}" stroke-opacity=".55" stroke-width="40" stroke-linecap="round">{slats}</g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -234;0 -234;0 0" keyTimes="0;.08;.26;.9;1"
+      calcMode="spline" keySplines="0 0 1 1;.4 0 .2 1;0 0 1 1;.4 0 .2 1" dur="{T}s" repeatCount="indefinite"/></g></g>
+  <path d="M196 468L512 236L828 468" fill="none" stroke="{acc}" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M276 430V800M748 430V800" fill="none" stroke="{acc}" stroke-width="60" stroke-linecap="round"/>
+</g>
+<text x="358" y="141" font-family="{MONO}" font-size="10" fill="#7f88a8" letter-spacing="1.2">{esc(L["due"])}</text>
+{dues}
+'''
+
+
 def cards():
+    card('card-mygarage.svg', 1126, '#22D3EE', '#FBBF24', ios_icon('mygarage-ios'), 'MyGarage', 'IPHONE · IPAD · YOUR OWN SERVER',
+         ['Your garage in your pocket: services, repairs, deadlines', 'and what every car and bike really costs you.'],
+         viz_garage('#22D3EE', '#FBBF24'),
+         chips=['service plan by km or months', 'invoices & photos', 'cost per km', 'spec sheet by local AI', 'EN / IT'],
+         beam=4.8, cta='SEE IT ON GITHUB')
     card('card-skiapex.svg', 560, '#5CCFFF', '#EAF6FF', ios_icon('skiapex-ios'), 'Ski Apex', 'IPHONE · APPLE WATCH',
          ['Every run, lift, top speed and vertical metre of your', 'ski day, with your friends live on the map.'],
          viz_ski('#5CCFFF'), beam=0)
@@ -858,7 +965,7 @@ def cards():
 if __name__ == '__main__':
     hero()
     ticker()
-    header('h-ios.svg', '01', 'iPhone & iPad', '4 APPS · SWIFTUI')
+    header('h-ios.svg', '01', 'iPhone & iPad', '5 APPS · SWIFTUI')
     header('h-windows.svg', '02', 'Windows', '3 TOOLS · GAMING')
     header('h-selfhosted.svg', '03', 'Self-hosted', 'YOUR DATA, YOUR SERVER')
     footer()

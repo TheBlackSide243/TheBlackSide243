@@ -6,12 +6,13 @@
 </p>
 
 <p align="center">
-  I build the apps I wanted and couldn't find: a ski tracker, a lap timer, a wardrobe, a notebook, and a few Windows tools for gaming.<br>
+  I build the apps I wanted and couldn't find: a ski tracker, a lap timer, a wardrobe, a notebook, a garage logbook, and a few Windows tools for gaming.<br>
   <i>Faccio le app che cercavo e non trovavo. Quasi tutte parlano italiano e inglese.</i>
 </p>
 
 <p align="center"><img src="assets/h-ios.svg" width="100%" alt="iPhone &amp; iPad"></p>
 <p align="center">
+  <a href="https://github.com/TheBlackSide243/mygarage-ios"><img src="assets/card-mygarage.svg" width="804" alt="MyGarage: services, repairs, deadlines and costs of your cars and bikes"></a>
   <a href="https://github.com/TheBlackSide243/skiapex-ios"><img src="assets/card-skiapex.svg" width="400" alt="Ski Apex: ski day tracker for iPhone and Apple Watch"></a>
   <a href="https://github.com/TheBlackSide243/TrackLap"><img src="assets/card-tracklap.svg" width="400" alt="TrackLap: track lap timer with a 10 Hz GPS on any ESP32"></a>
   <a href="https://github.com/TheBlackSide243/shadowwear-ios"><img src="assets/card-shadowwear.svg" width="400" alt="ShadowWear: your wardrobe on your iPhone"></a>
@@ -23,7 +24,7 @@
   <a href="https://github.com/TheBlackSide243/shadowwear-ios/releases/latest"><img src="https://img.shields.io/github/v/release/TheBlackSide243/shadowwear-ios?style=flat-square&label=ShadowWear&labelColor=0b0c18&color=FF7A2E" alt="ShadowWear latest release"></a>
   <a href="https://github.com/TheBlackSide243/quaderno-appunti-ios/releases/latest"><img src="https://img.shields.io/github/v/release/TheBlackSide243/quaderno-appunti-ios?style=flat-square&label=Quaderno%20Appunti&labelColor=0b0c18&color=FDE047" alt="Quaderno Appunti latest release"></a>
   <br>
-  <sub>All four install from one source for Feather or AltStore: <a href="https://github.com/TheBlackSide243/feather-repo"><b>feather-repo</b></a></sub>
+  <sub>These four install from one source for Feather or AltStore: <a href="https://github.com/TheBlackSide243/feather-repo"><b>feather-repo</b></a> · MyGarage joins them with its first release</sub>
 </p>
 
 <p align="center"><img src="assets/h-windows.svg" width="100%" alt="Windows"></p>
