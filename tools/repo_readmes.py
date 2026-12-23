@@ -153,7 +153,7 @@ def appunti():
 
 
 def mygarage():
-    repo, acc = 'mygarage-ios', '22D3EE'
+    repo, acc = 'mygarage-ios', 'FF4B2B'
     t, eol = load(repo, 'README.md')
     head = '\n\n'.join([
         img('hero.svg', 'MyGarage: il garage in tasca · the garage in your pocket'),

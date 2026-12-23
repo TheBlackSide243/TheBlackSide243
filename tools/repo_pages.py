@@ -481,7 +481,7 @@ REPOS = {
         tech=['SWIFTUI', 'IPHONE', 'IPAD', 'APPLE PENCIL', 'PENCILKIT', 'PDF', 'ICLOUD DRIVE', 'HANDWRITING SEARCH'],
         heroes={'hero.svg': ['> note a mano per iPhone e iPad', '> Apple Pencil, quaderni e PDF', '> cerca dentro la tua scrittura']}),
     'mygarage-ios': dict(
-        buttons=[], scene='garage', sign='MY|GARAGE', acc='#22D3EE', acc2='#FBBF24', icon='ios', both=True,
+        buttons=[], scene='garage', sign='MY|GARAGE', acc='#FF4B2B', acc2='#FFBE2E', icon='ios', both=True,
         label='MyGarage: il garage in tasca',
         tech=['SWIFTUI', 'IPHONE', 'IPAD', 'SELF-HOSTED SERVER', 'NODE.JS', 'DOCKER', 'WEB'],
         heroes={'hero.svg': ['> il garage in tasca', '> the garage in your pocket', '> tagliandi · scadenze · spese']}),
