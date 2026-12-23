@@ -925,10 +925,10 @@ def viz_garage(acc, acc2, t=None):
 
 
 def cards():
-    card('card-mygarage.svg', 1126, '#22D3EE', '#FBBF24', ios_icon('mygarage-ios'), 'MyGarage', 'IPHONE · IPAD · YOUR OWN SERVER',
+    card('card-mygarage.svg', 1126, '#FF4B2B', '#FFBE2E', ios_icon('mygarage-ios'), 'MyGarage', 'IPHONE · IPAD · YOUR OWN SERVER',
          ['Your garage in your pocket: services, repairs, deadlines', 'and what every car and bike really costs you.'],
-         viz_garage('#22D3EE', '#FBBF24'),
-         chips=['service plan by km or months', 'invoices & photos', 'cost per km', 'spec sheet by local AI', 'EN / IT'],
+         viz_garage('#FF4B2B', '#FFBE2E'),
+         chips=['service plan by km or months', 'invoices & photos', 'cost per km', 'spec sheet by local AI', 'night & day looks'],
          beam=4.8, cta='SEE IT ON GITHUB')
     card('card-skiapex.svg', 560, '#5CCFFF', '#EAF6FF', ios_icon('skiapex-ios'), 'Ski Apex', 'IPHONE · APPLE WATCH',
          ['Every run, lift, top speed and vertical metre of your', 'ski day, with your friends live on the map.'],

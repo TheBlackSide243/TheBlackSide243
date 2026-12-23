@@ -19,12 +19,13 @@
   <a href="https://github.com/TheBlackSide243/quaderno-appunti-ios"><img src="assets/card-appunti.svg" width="400" alt="Quaderno Appunti: handwritten notes for iPhone and iPad"></a>
 </p>
 <p align="center">
+  <a href="https://github.com/TheBlackSide243/mygarage-ios/releases/latest"><img src="https://img.shields.io/github/v/release/TheBlackSide243/mygarage-ios?style=flat-square&label=MyGarage&labelColor=0b0c18&color=FF4B2B" alt="MyGarage latest release"></a>
   <a href="https://github.com/TheBlackSide243/skiapex-ios/releases/latest"><img src="https://img.shields.io/github/v/release/TheBlackSide243/skiapex-ios?style=flat-square&label=Ski%20Apex&labelColor=0b0c18&color=5CCFFF" alt="Ski Apex latest release"></a>
   <a href="https://github.com/TheBlackSide243/TrackLap/releases/latest"><img src="https://img.shields.io/github/v/release/TheBlackSide243/TrackLap?style=flat-square&label=TrackLap&labelColor=0b0c18&color=22D3EE" alt="TrackLap latest release"></a>
   <a href="https://github.com/TheBlackSide243/shadowwear-ios/releases/latest"><img src="https://img.shields.io/github/v/release/TheBlackSide243/shadowwear-ios?style=flat-square&label=ShadowWear&labelColor=0b0c18&color=FF7A2E" alt="ShadowWear latest release"></a>
   <a href="https://github.com/TheBlackSide243/quaderno-appunti-ios/releases/latest"><img src="https://img.shields.io/github/v/release/TheBlackSide243/quaderno-appunti-ios?style=flat-square&label=Quaderno%20Appunti&labelColor=0b0c18&color=FDE047" alt="Quaderno Appunti latest release"></a>
   <br>
-  <sub>These four install from one source for Feather or AltStore: <a href="https://github.com/TheBlackSide243/feather-repo"><b>feather-repo</b></a> · MyGarage joins them with its first release</sub>
+  <sub>These five install from one source for Feather or AltStore: <a href="https://github.com/TheBlackSide243/feather-repo"><b>feather-repo</b></a></sub>
 </p>
 
 <p align="center"><img src="assets/h-windows.svg" width="100%" alt="Windows"></p>
