@@ -127,7 +127,8 @@ def shadowwear():
             badge('iPhone', 'iOS 17+', acc, 'apple'),
             badge('server', 'Docker', acc, 'docker'),
             badge('lingue', 'IT | EN', acc, alt='Italiano e inglese')),
-        dl(repo, 'Download .ipa'),
+        row(button('https://testflight.apple.com/join/vj1YwnYb', 'btn-testflight.svg', 'TestFlight'),
+            button(f'{ME}/{repo}/releases/latest', 'btn-download.svg', 'Download .ipa')),
         '<p align="center">\n  <a href="#italiano"><b>Italiano</b></a> · <a href="#english"><b>English</b></a>\n</p>',
         lang_bar('it'),
     ])

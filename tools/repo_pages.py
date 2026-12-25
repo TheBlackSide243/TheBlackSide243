@@ -471,6 +471,7 @@ REPOS = {
         heroes={'hero-it.svg': ['> cronometro da pista per iPhone', '> giri, intermedi e delta in diretta', '> un GPS a 10 Hz su un ESP32'],
                 'hero-en.svg': ['> track lap timer for iPhone', '> laps, sectors and a live delta', '> a 10 Hz GPS on any ESP32']}),
     'shadowwear-ios': dict(
+        buttons=[('btn-testflight.svg', 'TESTFLIGHT', 'right'), ('btn-download.svg', 'DOWNLOAD', 'down')],
         scene='wear', sign='SHADOW|WEAR', acc='#FF7A2E', acc2=PINK, icon='ios', both=True,
         label="ShadowWear: il tuo armadio sull'iPhone",
         tech=['SWIFTUI', 'IPHONE', 'VISION', 'WEATHER', 'OUTFITS', 'PACKING LISTS', 'SELF-HOSTED SERVER', 'NODE.JS', 'DOCKER', 'OLLAMA'],
