@@ -160,6 +160,8 @@ def mygarage():
     head = '\n\n'.join([
         img('hero.svg', 'MyGarage: il garage in tasca · the garage in your pocket'),
         img('ticker.svg', 'SwiftUI · iPhone · iPad · server da tenere in casa · Node.js · Docker · web'),
+        row(button('https://testflight.apple.com/join/V8JVpJF8', 'btn-testflight.svg', 'TestFlight'),
+            button(f'{ME}/{repo}/releases/latest', 'btn-download.svg', 'Download .ipa')),
         '<p align="center">\n  <a href="#italiano"><b>Italiano</b></a> · <a href="#english"><b>English</b></a>\n</p>',
         lang_bar('it'),
     ])
