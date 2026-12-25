@@ -477,6 +477,7 @@ REPOS = {
         tech=['SWIFTUI', 'IPHONE', 'VISION', 'WEATHER', 'OUTFITS', 'PACKING LISTS', 'SELF-HOSTED SERVER', 'NODE.JS', 'DOCKER', 'OLLAMA'],
         heroes={'hero.svg': ["> il tuo armadio sull'iPhone", '> your wardrobe on your iPhone', '> outfit · meteo · valigia']}),
     'quaderno-appunti-ios': dict(
+        buttons=[('btn-testflight.svg', 'TESTFLIGHT', 'right'), ('btn-download.svg', 'DOWNLOAD', 'down')],
         scene='notes', sign='QUADERNO |APPUNTI', acc='#FDE047', acc2=PINK, icon='ios',
         label='Quaderno Appunti: note a mano per iPhone e iPad',
         tech=['SWIFTUI', 'IPHONE', 'IPAD', 'APPLE PENCIL', 'PENCILKIT', 'PDF', 'ICLOUD DRIVE', 'HANDWRITING SEARCH'],

@@ -147,7 +147,8 @@ def appunti():
             badge('iPhone e iPad', 'iOS 17+', acc, 'apple'),
             badge('Apple Pencil', 'PencilKit', acc),
             badge('lingue', 'IT | EN', acc, alt='Italiano e inglese')),
-        dl(repo, 'Download .ipa'),
+        row(button('https://testflight.apple.com/join/xCueWxv3', 'btn-testflight.svg', 'TestFlight'),
+            button(f'{ME}/{repo}/releases/latest', 'btn-download.svg', 'Download .ipa')),
     ])
     t = swap(t, '# Quaderno Appunti\n', head + '\n')
     store(repo, 'README.md', end(t, FOOT_IT), eol)
